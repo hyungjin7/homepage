@@ -42,8 +42,11 @@
       timeStyle: short
       dateStyle: medium
       hourCycle: h23
+# 검색창 → Gemini(2026-12-05 사용자 요청). Gemini 는 주소로 검색어 받는 공식 방법이 없어
+# 확장 프로그램(?q= 지원)이 없으면 Gemini 첫 화면만 열린다.
 - search:
-    provider: google
+    provider: custom
+    url: https://gemini.google.com/app?q=
     target: _blank
 # 인천 날씨(OpenMeteo, 키 필요 없음). 2026-11-26 사용자 요청: 맨 오른쪽(검색창 뒤)
 - openmeteo:
